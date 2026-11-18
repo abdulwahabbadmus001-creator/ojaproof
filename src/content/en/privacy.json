@@ -1,0 +1,91 @@
+{
+  "title": "Privacy policy",
+  "subtitle": "How {{appName}} protects your business and customer data.",
+  "lastUpdated": "Last updated: 14 November 2026",
+  "firstRunNotice": {
+    "title": "Welcome to {{appName}}",
+    "body": "Before you begin, here is how your transaction records are stored and protected:",
+    "localBullet": "Receipts, customer contacts and your business profile are saved locally on this device in IndexedDB so you can work offline.",
+    "syncBullet": "When you sign in and connect to the internet, receipts sync to OjaFlow servers to generate sequential numbers and public verification codes.",
+    "privacyLink": "Read Privacy Policy",
+    "termsLink": "Read Terms of Use",
+    "acceptButton": "Understand and continue"
+  },
+  "sections": {
+    "whatWeCollect": {
+      "title": "1. What we collect",
+      "body": "{{appName}} collects your trader account profile (name, Nigerian phone number, preferred language, 4-digit PIN hash and security recovery question/answer hash), your business profile (business name, phone, email, address, logo and receipt prefix), and the receipts and customer details you create."
+    },
+    "storedOnDevice": {
+      "title": "2. What is stored on this device (IndexedDB)",
+      "body": "To work offline, this browser stores your receipts, customers, business profile, pending sync queue and non-sensitive app preferences in an IndexedDB database named ojaproof. Auth tokens are never stored in localStorage."
+    },
+    "storedOnServers": {
+      "title": "3. What is stored on our servers (Neon PostgreSQL)",
+      "body": "When synced, your business profile, customers, receipts, line items, delivery channel logs and audit events are stored in our encrypted PostgreSQL database so your records are backed up and verifiable."
+    },
+    "publicVerifyVisible": {
+      "title": "4. What is visible on the public verification page (/v/:code)",
+      "body": "Anyone with a receipt's 8-character public code or QR link can view only: verification status, business name, business logo, customer name, record type, issue timestamp, item descriptions/serials/quantities/prices, total, amount paid, void reason (if voided) and SHA-256 content hash validity. Customer phone numbers, customer emails, business contact details, notes and internal IDs are never exposed."
+    },
+    "neverShareOrSell": {
+      "title": "5. What we never share or sell",
+      "body": "We never sell, rent or share your business records or customer lists with advertisers or data brokers. {{appName}} embeds zero third-party analytics, tracking pixels or external font requests."
+    },
+    "clearingLocalData": {
+      "title": "6. How to clear local data",
+      "body": "You can clear the app shell cache, remove synced receipts, or erase all local device data at any time under More -> Settings -> Storage & cache, or when signing out."
+    },
+    "deletingAccount": {
+      "title": "7. How to request account or data deletion",
+      "body": "You may export your records as JSON or CSV at any time and request full account and server data deletion by contacting our support team."
+    },
+    "contactRights": {
+      "title": "8. Your Nigerian Data Protection Act (NDPA) rights & contact",
+      "body": "Under the Nigeria Data Protection Act (NDPA), you have the right to access, export, correct and request deletion of your personal data. Contact us at {{supportEmail}}."
+    }
+  },
+  "disclosure": {
+    "title": "Cookie & browser storage disclosure",
+    "subtitle": "Every cookie, IndexedDB table and cache used by {{appName}}:",
+    "colName": "Name",
+    "colType": "Type",
+    "colPurpose": "Purpose",
+    "colDuration": "Duration",
+    "sessionCookie": {
+      "type": "HTTP-only Cookie",
+      "purpose": "Maintains your authenticated OjaFlow session securely.",
+      "duration": "Session / 7 days"
+    },
+    "receiptsTable": {
+      "type": "IndexedDB Table",
+      "purpose": "Stores offline and synced receipts on this device.",
+      "duration": "Until cleared by user"
+    },
+    "customersTable": {
+      "type": "IndexedDB Table",
+      "purpose": "Caches your business customer directory for offline lookup.",
+      "duration": "Until cleared by user"
+    },
+    "businessTable": {
+      "type": "IndexedDB Table",
+      "purpose": "Caches your business profile, receipt prefix and logo.",
+      "duration": "Until cleared by user"
+    },
+    "settingsTable": {
+      "type": "IndexedDB Table",
+      "purpose": "Stores theme, language, privacy notice version and offline session flags.",
+      "duration": "Until cleared by user"
+    },
+    "syncQueueTable": {
+      "type": "IndexedDB Table",
+      "purpose": "Queues pending offline receipt creations, voids and delivery logs.",
+      "duration": "Until synced or cleared"
+    },
+    "appShellCache": {
+      "type": "Cache Storage",
+      "purpose": "Stores the static app shell, self-hosted fonts and icons for offline launch.",
+      "duration": "Until app update or cache clear"
+    }
+  }
+}

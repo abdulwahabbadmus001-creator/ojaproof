@@ -1,0 +1,25 @@
+{
+  "hexColors": [
+    {
+      "file": "src/assets/react.svg",
+      "reason": "Static SVG vector graphic asset."
+    },
+    {
+      "file": "src/assets/vite.svg",
+      "reason": "Static SVG vector graphic asset."
+    }
+  ],
+  "urls": [
+    {
+      "file": "src/assets/react.svg",
+      "reason": "Standard XML SVG namespace declaration (xmlns)."
+    },
+    {
+      "file": "src/assets/vite.svg",
+      "reason": "Standard XML SVG namespace declaration (xmlns)."
+    }
+  ],
+  "jsxText": [],
+  "storageKeys": [],
+  "emails": []
+}

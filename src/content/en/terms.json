@@ -1,0 +1,31 @@
+{
+  "title": "Terms of use",
+  "subtitle": "Plain-language terms for using {{appName}}.",
+  "lastUpdated": "Last updated: 14 November 2026",
+  "sections": {
+    "serviceScope": {
+      "title": "1. About {{appName}}",
+      "body": "{{appName}} is a digital receipt and transaction proof tool built on OjaFlow. It helps traders and businesses record sales, purchases, services and transfers offline and verify them online."
+    },
+    "traderResponsibilities": {
+      "title": "2. Trader responsibilities & customer consent",
+      "body": "You are responsible for the accuracy of the receipt details you enter and for obtaining your customer's consent before recording their phone number or email address to send a receipt."
+    },
+    "verificationLimits": {
+      "title": "3. What verification proves",
+      "body": "A Verified status on /v/:code confirms that the receipt matches the cryptographic SHA-256 content hash recorded by the issuing business on {{appName}} and has not been altered or voided since creation."
+    },
+    "voidingPolicy": {
+      "title": "4. Voiding receipts",
+      "body": "Issued receipts cannot be silently deleted or edited after syncing. If a transaction is cancelled or entered in error, you must void the receipt with a clear reason."
+    },
+    "availability": {
+      "title": "5. Offline-first availability & backups",
+      "body": "While {{appName}} works offline on your device, you should regularly sign in to sync pending receipts and use the JSON/CSV export tools in Settings to keep your own backups."
+    },
+    "contact": {
+      "title": "6. Support & contact",
+      "body": "For questions or support regarding these Terms, contact {{supportEmail}}."
+    }
+  }
+}

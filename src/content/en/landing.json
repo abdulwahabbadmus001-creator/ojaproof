@@ -1,0 +1,149 @@
+{
+  "nav": {
+    "about": "About OjaProof",
+    "aboutDescription": "See how transaction proof works."
+  },
+  "meta": {
+    "title": "Show your proof. | {{appName}}",
+    "description": "Create a receipt in seconds. Send it by WhatsApp or Gmail. Anyone verifies it with one scan."
+  },
+  "hero": {
+    "eyebrow": "Free for traders and buyers",
+    "title": "Show your proof.",
+    "subtitle": "Create a receipt in seconds. Send it by WhatsApp or Gmail. Anyone verifies it with one scan.",
+    "create": "Create free account",
+    "signIn": "Sign in with PIN",
+    "install": "Install app",
+    "chips": ["Free", "Works offline", "No trackers"],
+    "verified": "Verified",
+    "sampleTitle": "Sale receipt",
+    "sampleNumber": "OP-2026-001284",
+    "sampleItem": "Solar generator",
+    "sampleAmount": "₦285,000.00",
+    "sampleDate": "Today",
+    "scrollHint": "Continue to the example"
+  },
+  "header": {
+    "navigation": "Landing page",
+    "features": "Features",
+    "howItWorks": "How it works",
+    "faq": "FAQ",
+    "getStarted": "Get started",
+    "openMenu": "Open page menu",
+    "menuTitle": "Explore",
+    "skipToContent": "Skip to content"
+  },
+  "problem": {
+    "title": "Years later, someone asks for the receipt.",
+    "body": "A generator. A phone. A plot of land. Without a record you pay more or lose the argument. OjaProof keeps the record for you.",
+    "label": "Example scenario",
+    "frames": [
+      { "title": "A purchase is made", "caption": "Keep the details together." },
+      { "title": "A question comes later", "caption": "Find the record when it matters." },
+      { "title": "Proof is ready", "caption": "One scan checks the receipt." }
+    ]
+  },
+  "steps": {
+    "kicker": "Simple by design",
+    "title": "How it works.",
+    "items": [
+      { "title": "Record", "body": "Add the customer’s name, items and serial numbers." },
+      { "title": "Send", "body": "Share by WhatsApp or Gmail, or call the customer." },
+      { "title": "Verify", "body": "Anyone scans the QR code. No app. No account." },
+      { "title": "Keep", "body": "Export your records any time." }
+    ]
+  },
+  "demo": {
+    "title": "Try the fingerprint.",
+    "body": "Change the amount. Watch the fingerprint break.",
+    "label": "Sample data. Not a real receipt.",
+    "amountLabel": "Receipt amount",
+    "statusMatches": "Matches the record",
+    "statusAltered": "Record altered",
+    "statusUnavailable": "Fingerprint preview is unavailable in this browser.",
+    "fingerprintLabel": "SHA-256 fingerprint",
+    "reset": "Reset",
+    "pending": "Preparing fingerprint",
+    "note": "A fingerprint is a unique summary of receipt details; any change produces a different fingerprint.",
+    "sample": {
+      "customer": "Amaka Okafor",
+      "item": "Solar generator",
+      "quantity": 1,
+      "amountKobo": 28500000,
+      "currency": "NGN",
+      "recordType": "sale",
+      "serialNumber": "SG-2048"
+    }
+  },
+  "recordTypes": {
+    "eyebrow": "Flexible record keeping",
+    "title": "One app for every record.",
+    "sale": "Sale",
+    "saleBody": "Record items sold and payments received.",
+    "purchase": "Purchase",
+    "purchaseBody": "Keep a clear record of what you buy.",
+    "service": "Service",
+    "serviceBody": "Document work completed for a customer.",
+    "transfer": "Transfer",
+    "transferBody": "Track items or value handed over."
+  },
+  "devices": {
+    "eyebrow": "Ready where you work",
+    "title": "Your records, on every screen.",
+    "phone": "Home",
+    "tablet": "New receipt",
+    "desktop": "Verify"
+  },
+  "features": {
+    "eyebrow": "Made for busy days",
+    "title": "Built for real market days.",
+    "items": [
+      "Works offline",
+      "WhatsApp and Gmail",
+      "QR verification",
+      "Serial numbers",
+      "Voice input",
+      "Local languages",
+      "Naira and local phone formats",
+      "Export your data",
+      "Install on your phone"
+    ]
+  },
+  "nigeria": {
+    "eyebrow": "Local details, built in",
+    "title": "Made for business in Nigeria.",
+    "amountLabel": "A clear record",
+    "phoneLabel": "Local phone format",
+    "languagesLabel": "Use your language",
+    "phoneLocal": "0803 123 4567",
+    "phoneInternational": "234803 123 4567",
+    "currency": "₦",
+    "languages": ["English", "Pidgin", "Yoruba", "Hausa", "Igbo"]
+  },
+  "trust": {
+    "title": "What verification means.",
+    "body": "A verified receipt exists in OjaProof and has not changed since issue. Verification does not replace tax or legal requirements.",
+    "issuerDisclosure": "Business details are entered by the issuer. OjaProof does not verify them.",
+    "privacyTitle": "Private by design.",
+    "privacyPoints": ["No trackers.", "No adverts.", "Phone numbers and emails stay off the public page.", "You export your data any time."]
+  },
+  "faq": {
+    "eyebrow": "Answers",
+    "title": "Good questions.",
+    "all": "See all questions"
+  },
+  "final": {
+    "title": "Start your first record today.",
+    "create": "Create free account",
+    "signIn": "Sign in with PIN"
+  },
+  "footer": {
+    "navigation": "Footer links",
+    "faq": "FAQ",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "support": "Support",
+    "ojaflow": "OjaFlow",
+    "copyright": "© {{year}} {{appName}}"
+  }
+}

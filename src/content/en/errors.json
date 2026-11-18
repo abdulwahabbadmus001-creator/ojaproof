@@ -1,0 +1,99 @@
+{
+  "boundary": {
+    "title": "Something went wrong",
+    "description": "Reload the app to continue.",
+    "reloadButton": "Reload app"
+  },
+  "config": {
+    "title": "Configuration required",
+    "subtitle": "One or more required environment variables are missing or invalid.",
+    "missingHeading": "Missing or invalid variables:",
+    "hint": "Check your .env file against .env.example and restart the app."
+  },
+  "env": {
+    "title": "Configuration required",
+    "description": "One or more required environment variables are missing or invalid. Check your .env file and restart the app.",
+    "missingLabel": "Missing or invalid variables:"
+  },
+  "settings": {
+    "themeLoadFailed": "Could not load theme preference"
+  },
+  "auth": {
+    "invalidCredentials": "Invalid phone number, OjaTag or PIN.",
+    "invalidPinFormat": "Enter a 4-digit PIN (0–9).",
+    "recoveryFailed": "Could not verify security answer or reset PIN.",
+    "phoneAlreadyRegistered": "An account with this phone number already exists."
+  },
+  "export": {
+    "fileTooLarge": "This backup file exceeds the 10 MB size limit.",
+    "invalidJson": "This file is not valid JSON.",
+    "invalidRecord": "This file is not a valid OjaProof JSON export.",
+    "unsupportedSchema": "This backup uses an unsupported schema version."
+  },
+  "validation": {
+    "customerNameRequired": "Customer name is required (1–120 characters)",
+    "itemsRequired": "Add at least one item or service",
+    "itemDescriptionRequired": "Description is required (1–200 characters)",
+    "descriptionRequired": "Description is required (1–200 characters)",
+    "itemQuantityInvalid": "Quantity must be a whole number between 1 and 100,000",
+    "quantityInvalid": "Quantity must be a whole number between 1 and 100,000",
+    "itemQuantityRange": "Quantity must be a whole number between 1 and 100,000",
+    "itemPriceInvalid": "Enter a valid amount",
+    "priceInvalid": "Enter a valid amount",
+    "discountNegative": "Discount cannot be negative",
+    "discountExceedsSubtotal": "Discount cannot exceed the items subtotal",
+    "amountPaidNegative": "Amount paid cannot be negative",
+    "voidReasonRequired": "Enter a reason between 3 and 300 characters to void this receipt.",
+    "phoneRequired": "Enter a valid Nigerian phone number",
+    "identifierRequired": "Enter your phone number or OjaTag",
+    "firstNameRequired": "First name is required",
+    "lastNameRequired": "Last name is required",
+    "pinInvalid": "Enter a 4-digit PIN (0–9)",
+    "pinFormat": "Enter a 4-digit PIN (0–9)",
+    "securityQuestionRequired": "Choose a security question",
+    "securityAnswerRequired": "Security answer must be at least 2 characters",
+    "prefixInvalid": "Receipt prefix must be 2 to 6 uppercase letters or digits",
+    "prefixFormat": "Receipt prefix must be 2 to 6 uppercase letters or digits",
+    "logoTooLarge": "Logo image exceeds the {{maxKb}} KB limit"
+  },
+  "backup": {
+    "invalidFormat": "This file is not a valid OjaProof JSON export or exceeds the size limit.",
+    "tooLarge": "This backup file exceeds the 10 MB size limit."
+  },
+  "sync": {
+    "rejectedDefault": "Rejected by server during sync"
+  },
+  "api": {
+    "networkError": "Network unavailable. Your changes are saved locally.",
+    "timeoutError": "The request timed out. Please try again.",
+    "unauthorized": "Your session has expired. Please sign in again.",
+    "rateLimited": "Too many attempts. Please wait {{seconds}} seconds before trying again.",
+    "rateLimitedGeneric": "Too many requests. Please wait a moment and try again.",
+    "rateLimitedNoSeconds": "Too many requests. Please wait a moment and try again.",
+    "conflict": "An account or record with these details already exists.",
+    "notFound": "The requested record could not be found.",
+    "serverError": "The server encountered an error. Please try again shortly.",
+    "invalidBackup": "This file is not a valid OjaProof JSON export or exceeds the size limit.",
+    "readBackupFailed": "Could not read this backup file.",
+    "importFailed": "Could not import backup.",
+    "exportFailed": "Could not export data.",
+    "themeLoadFailed": "Could not load theme preference",
+    "themeSaveFailed": "Could not save theme preference",
+    "dashboardLoadFailed": "Could not load your dashboard",
+    "historyLoadFailed": "Could not load receipt history",
+    "customersLoadFailed": "Could not load customers",
+    "customerProfileLoadFailed": "Could not load customer profile",
+    "customerSaveFailed": "Could not save customer",
+    "businessLoadFailed": "Could not load business details",
+    "businessSaveFailed": "Could not save business details",
+    "imageFileRequired": "Choose an image file",
+    "imageResizeFailed": "Could not resize this image",
+    "receiptSaveFailed": "Could not save receipt. Please try again.",
+    "receiptLoadFailed": "Could not load receipt",
+    "qrCreateFailed": "Could not create receipt QR code",
+    "voidFailed": "Could not void this receipt. Please try again.",
+    "reportsLoadFailed": "Could not load reports",
+    "micAccessFailed": "Could not access the microphone",
+    "voiceStartFailed": "Could not start voice notes"
+  }
+}

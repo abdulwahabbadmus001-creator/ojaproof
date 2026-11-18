@@ -1,0 +1,75 @@
+{
+  "title": "FAQ & Help",
+  "subtitle": "How {{appName}} works.",
+  "searchAria": "Search FAQ",
+  "searchPlaceholder": "Search questions or topics...",
+  "allCategories": "All topics",
+  "copyAnswer": "Copy answer",
+  "emptyTitle": "No matching questions",
+  "emptyDescription": "Try searching with different keywords or select All topics.",
+  "categories": {
+    "gettingStarted": "Getting started",
+    "receipts": "Receipts",
+    "sending": "Sending",
+    "offlineSync": "Offline and sync",
+    "verification": "Verification",
+    "privacyData": "Privacy and data",
+    "troubleshooting": "Troubleshooting"
+  },
+  "items": [
+    {
+      "id": "getting-started-overview",
+      "category": "gettingStarted",
+      "question": "How do I start using {{appName}}?",
+      "answer": "Sign in with your OjaFlow phone number (or OjaTag) and 4-digit PIN, or create a new trader account. Set up your business name, prefix and logo under More -> Business profile, then tap New to create your first receipt."
+    },
+    {
+      "id": "creating-receipts",
+      "category": "receipts",
+      "question": "How are receipt totals and numbers calculated?",
+      "answer": "Enter each item's description, quantity and unit price in naira, plus any discount and amount paid. {{appName}} stores amounts in integer kobo and the server recomputes line totals, subtotal and total on sync, assigning a sequential number such as OP-2026-000001."
+    },
+    {
+      "id": "voiding-a-receipt",
+      "category": "receipts",
+      "question": "Can I edit or delete a receipt after saving?",
+      "answer": "Synced receipts cannot be edited so that both seller and buyer can trust the record. If a mistake was made or an item was returned, open the receipt and tap Void receipt with a reason. Voided receipts stay in your history and are excluded from report totals."
+    },
+    {
+      "id": "sharing-whatsapp-email",
+      "category": "sending",
+      "question": "Why is sending disabled until a receipt syncs?",
+      "answer": "Sharing via WhatsApp or Gmail includes the receipt's server-assigned sequential number, QR code and 8-character public verification link. Once your device connects and sync completes, the Share receipt options unlock automatically."
+    },
+    {
+      "id": "offline-and-sync",
+      "category": "offlineSync",
+      "question": "What happens when I create receipts without internet?",
+      "answer": "Every receipt is saved immediately to your browser's IndexedDB database on this device. When your internet connection and session are active, {{appName}} syncs pending receipts in the background in batches and updates each receipt with its official number and public code."
+    },
+    {
+      "id": "how-verification-works",
+      "category": "verification",
+      "question": "How does public receipt verification check if a record was altered?",
+      "answer": "When a receipt is created on the server, {{appName}} computes a SHA-256 content hash over the business ID, receipt ID, receipt number, record type, customer name, currency, issue timestamp, ordered items, discount and total. Whenever anyone opens the /v/:code verification link, the server recomputes the hash from stored data and compares it to confirm whether the record is intact or altered."
+    },
+    {
+      "id": "does-ojaproof-verify-businesses",
+      "category": "verification",
+      "question": "Does OjaProof verify businesses?",
+      "answer": "No. Business details such as the business name, logo and contact information are entered by the issuer. {{appName}} verifies that a receipt record exists and has not been altered or voided since it was issued, but {{appName}} does not verify the identity or registration of the business."
+    },
+    {
+      "id": "privacy-and-local-storage",
+      "category": "privacyData",
+      "question": "Does the public verification page show phone numbers or emails?",
+      "answer": "No. The public verification endpoint never returns customer phone numbers, customer emails, business contact details, notes or internal database IDs. You can also inspect or clear local browser storage at any time under More -> Settings."
+    },
+    {
+      "id": "troubleshooting-sync-rejected",
+      "category": "troubleshooting",
+      "question": "What should I do if a receipt shows Sync failed or wakes the server slowly?",
+      "answer": "If the server was asleep, a Waking the server banner appears after 3 seconds while {{appName}} retries automatically. If a specific receipt was rejected during sync, open the receipt preview to see the reason and tap Retry sync."
+    }
+  ]
+}
