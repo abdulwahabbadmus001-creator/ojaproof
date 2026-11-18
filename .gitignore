@@ -39,3 +39,5 @@ backend/*.sqlite3
 *.njsproj
 *.sln
 *.sw?
+
+backend/
